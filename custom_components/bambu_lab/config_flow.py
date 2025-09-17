@@ -486,8 +486,8 @@ class BambuLabFlowHandler(config_entries.ConfigFlow, domain=DOMAIN):
         fields[vol.Required('host', default = default_host)] = TEXT_SELECTOR
         fields[vol.Required('serial', default = default_serial)] = TEXT_SELECTOR
         fields[vol.Required('access_code', default = default_access_code)] = TEXT_SELECTOR
-        fields[vol.Optional('print_cache_count', default=str(default_print_cache_count))] = NUMBER_SELECTOR
-        fields[vol.Optional('timelapse_cache_count', default=str(default_timelapse_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('print_cache_count', default=int(default_print_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('timelapse_cache_count', default=int(default_timelapse_cache_count))] = NUMBER_SELECTOR
         fields[vol.Optional('usage_hours', default=default_usage_hours)] = NUMBER_SELECTOR
         fields[vol.Required('advanced')] = section(
             vol.Schema({

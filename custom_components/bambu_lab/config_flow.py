@@ -403,8 +403,8 @@ class BambuLabFlowHandler(config_entries.ConfigFlow, domain=DOMAIN):
         fields[vol.Optional('local_mqtt', default = False)] = BOOLEAN_SELECTOR
         fields[vol.Optional('host', default=default_host)] = TEXT_SELECTOR
         fields[vol.Optional('access_code', default = default_access_code)] = TEXT_SELECTOR
-        fields[vol.Optional('print_cache_count', default=str(default_print_cache_count))] = NUMBER_SELECTOR
-        fields[vol.Optional('timelapse_cache_count', default=str(default_timelapse_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('print_cache_count', default=int(default_print_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('timelapse_cache_count', default=int(default_timelapse_cache_count))] = NUMBER_SELECTOR
         fields[vol.Optional('usage_hours', default=default_usage_hours)] = NUMBER_SELECTOR
         fields[vol.Required('advanced')] = section(
             vol.Schema({
@@ -800,8 +800,8 @@ class BambuOptionsFlowHandler(config_entries.OptionsFlow):
         fields[vol.Required('serial', default=default_serial)] = printer_selector
         fields[vol.Optional('local_mqtt', default=default_local_mqtt)] = BOOLEAN_SELECTOR
         fields[vol.Optional('access_code', default=default_access_code)] = TEXT_SELECTOR
-        fields[vol.Optional('print_cache_count', default=str(default_print_cache_count))] = NUMBER_SELECTOR
-        fields[vol.Optional('timelapse_cache_count', default=str(default_timelapse_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('print_cache_count', default=int(default_print_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('timelapse_cache_count', default=int(default_timelapse_cache_count))] = NUMBER_SELECTOR
         fields[vol.Optional('usage_hours', default=default_usage_hours)] = NUMBER_SELECTOR
         fields[vol.Required('advanced')] = section(
             vol.Schema({
@@ -879,8 +879,8 @@ class BambuOptionsFlowHandler(config_entries.OptionsFlow):
 
         fields[vol.Required('host', default=default_host)] = TEXT_SELECTOR
         fields[vol.Required('access_code', default=default_access_code)] = TEXT_SELECTOR
-        fields[vol.Optional('print_cache_count', default=str(default_print_cache_count))] = NUMBER_SELECTOR
-        fields[vol.Optional('timelapse_cache_count', default=str(default_timelapse_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('print_cache_count', default=int(default_print_cache_count))] = NUMBER_SELECTOR
+        fields[vol.Optional('timelapse_cache_count', default=int(default_timelapse_cache_count))] = NUMBER_SELECTOR
         fields[vol.Optional('usage_hours', default=default_usage_hours)] = NUMBER_SELECTOR
         fields[vol.Required('advanced')] = section(
             vol.Schema({
